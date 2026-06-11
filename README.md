@@ -1,0 +1,48 @@
+# Hi, I'm Ellie 👋
+
+I build web tools that make everyday life a little easier — from AI-powered productivity dashboards to nonprofit management portals.
+
+---
+
+## Projects
+
+### [Pretty Productive](https://elliesherven123.github.io/pretty-productive/)
+
+![Pretty Productive screenshot](Pretty_Productive.png)
+
+AI-assisted productivity dashboard built with Claude and hosted on GitHub Pages. Combines email visibility, calendar management, schedule forecasting, and productivity shortcuts into a centralized workspace for daily planning and execution — with a little fun and whimsy built in.
+
+`AI` `productivity` `GitHub Pages` `Claude`
+
+---
+
+### [Nonprofit Expense Portal](https://elliesherven123.github.io/k4c/)
+
+![Nonprofit Expense Portal screenshot](Non-Profit_Expense.png)
+
+Centralized expense tracking portal for a nonprofit organization managing grant-funded spending. Board members submit receipts through a web form, with expenses automatically recorded in a spreadsheet and receipt images organized in a dedicated storage folder — improving transparency and creating an auditable record of grant expenditures.
+
+`nonprofit` `web form` `expense tracking` `GitHub Pages`
+
+---
+
+### [Disney Day Planner](https://elliesherven123.github.io/disney/)
+
+![Disney Day Planner screenshot](Disney_Dashboard.png)
+
+AI-powered Disney vacation planning dashboard that centralizes itineraries, dining reservations, budgets, packing lists, and trip details in one place. Built to simplify the planning process and reduce stress for families preparing for a Disney vacation.
+
+`AI` `trip planning` `dashboard` `GitHub Pages`
+
+---
+
+### Coming soon...
+More projects on the way — stay tuned!
+
+---
+
+[See more about me on my LinkedIn profile](https://www.linkedin.com/in/elliesherven/)
+
+---
+
+*Thanks for stopping by!*
