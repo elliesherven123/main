@@ -1,6 +1,6 @@
 # Hi, I'm Ellie 👋
 
-I build web tools that make everyday life a little easier — from AI-powered productivity dashboards to nonprofit management portals.
+I love building simple web tools that make everyday life a little easier. The sillier and more niche the problem, the better.
 
 ---
 
@@ -42,7 +42,3 @@ More projects on the way — stay tuned!
 ---
 
 [See more about me on my LinkedIn profile](https://www.linkedin.com/in/elliesherven/)
-
----
-
-*Thanks for stopping by!*
