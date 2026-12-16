@@ -1,0 +1,65 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Meeting Math | Ellie Sherven</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf8ef;color:#183d33;font:16px Arial,sans-serif}main{width:min(960px,92%);margin:auto}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}nav,footer{padding:21px 0;font-size:14px}nav{border-bottom:1px solid #cbcec2}b{font-size:19px;letter-spacing:-.6px}button,input,select{font:inherit;color:inherit;border:1px solid #bfcac2;border-radius:10px;background:white;padding:12px;min-width:0}button{cursor:pointer;font-weight:bold}button:hover{filter:brightness(.94)}button:disabled{opacity:.55;cursor:default}.link{border:none;background:transparent;padding:6px 0;text-decoration:underline;text-underline-offset:4px;font-size:14px}header{text-align:center;margin:42px 0 32px}h1{font: bold clamp(44px,7vw,78px)/1 Georgia;letter-spacing:-.065em;margin:0}i{color:#28785c}p{line-height:1.5;margin:12px 0;color:#51675d}.grid{display:grid;grid-template-columns:1fr 1.08fr;gap:24px;align-items:start}section,article,dialog{padding:30px;border-radius:22px;border:1px solid #d7dbce;background:#fffefa}h2{margin:0;font: bold 26px Georgia;letter-spacing:-1px}label{display:block;flex:1;font-size:14px;font-weight:bold;margin-top:20px}input,select{width:100%;margin-top:8px;font-size:17px;font-weight:400}fieldset{margin:0;padding:0;border:none;min-width:0}.group{display:grid;grid-template-columns:1fr 1.6fr auto;align-items:end;gap:10px}.group button{margin-bottom:4px}#add{color:#28785c;margin-top:9px}small,footer{color:#567066;line-height:1.5}small{display:block;margin-top:18px}article{background:#103f34;color:#fcfaf0;position:relative;overflow:hidden;padding-bottom:38px;border:none;border-radius:22px 22px 0 0}article:after{content:'';position:absolute;bottom:0;left:0;right:0;height:10px;background:linear-gradient(45deg,#faf8ef 50%,transparent 51%) 0 0/20px 20px,linear-gradient(-45deg,#faf8ef 50%,transparent 51%) 0 0/20px 20px}.mono,#time{font: bold 14px monospace;letter-spacing:1px}.mono{font-size:12px;color:#c1e8d7;letter-spacing:1.6px}#cost{font:bold clamp(38px,6vw,68px) Georgia;letter-spacing:-.045em;overflow-wrap:anywhere;margin:15px 0 6px;color:#dafa8f}#time{font-size:22px}hr{border:0;border-top:1px dashed #739487;margin:22px 0}article .row{margin:14px 0}strong{font-variant-numeric:tabular-nums;text-align:right}#start{background:#daf990;color:#143e32;flex:1;border:none}#reset{background:transparent;border-color:#8aac9a}article button{padding:15px}footer{margin-top:30px;border-top:1px solid #cbcec2;font-size:13px}a{color:inherit}dialog{width:min(440px,92%);color:inherit}dialog::backdrop{background:#1237}svg{width:72px;float:right}#state{color:#dafa8f}#note{font-size:13px;color:#c1e8d7} @media(max-width:740px){.grid{grid-template-columns:1fr}section,article{padding:22px}article{padding-bottom:32px}header{margin:25px 0}#cost{font-size:48px}footer{flex-wrap:wrap}}
+</style>
+<main><nav><b>✳ &nbsp;Built by Ellie</b><button class=link onclick="document.querySelector('dialog').showModal()">How it works</button></nav>
+<header><h1>Meeting <i>Math</i></h1><p>Could this have been an email? Let’s put a price on it.</p></header>
+<div class=grid><section><h2>Who’s in the room?</h2>
+<fieldset id=setup><label>Pay basis<select id=basis><option>Annual salary (USD)</option><option>Hourly rate (USD)</option></select></label>
+<div id=groups></div><button class=link id=add>+ Add another pay group</button>
+<label>Planned length (minutes)<input id=mins type=number min=1 max=1440 required value=30></label>
+<label id=hoursLabel>Paid hours per year<input id=hours type=number min=1 max=8784 required value=2080></label></fieldset>
+<small>Use an average for everyone or split the room into pay groups. Pay details stay in this tab.</small></section>
+<article>
+<svg viewBox="0 0 100 100" fill="none" stroke="#102f27" stroke-width="4" stroke-linecap="round" aria-hidden=true><g transform="rotate(12 50 50)"><path stroke="#ffad88" d="M50 20V8M42 7H58M78 27l6-7"/><circle cx="50" cy="55" r="39" fill="#ffad88"/><circle cx="50" cy="55" r="31" fill="#fffaf0"/><path d="M50 31v4M25 55h4M71 55h4M50 55L38 43M50 55l9-17M40 65q10 14 20 0"/></g></svg>
+<div class=mono>MEETING COST</div><div id=cost>$0.00</div>
+<div class=row><span id=time>00:00:00</span><span class=mono id=state>● READY</span></div>
+<hr><div class=row>Attendees<strong id=people></strong></div><div class=row>Cost per minute<strong id=rate></strong></div><div class=row><span id=lengthText></span><strong id=total></strong></div><div class=row>Weekly for 52 weeks<strong id=year></strong></div>
+<hr><div class=row><button id=start>▶ &nbsp; Start meeting</button><button id=reset>Reset</button></div><div id=note>Estimated salary cost only. Benefits excluded.</div>
+</article></div>
+<footer><a href="https://elliesherven123.github.io/main/">← More projects by Ellie Sherven</a><button class=link id=copy>Copy summary</button></footer></main>
+<dialog><h2>Behind the math</h2><p>For each group, multiply headcount by average annual pay and divide by paid hours per year. The default is 40 hours × 52 weeks. Hourly rates skip that division.</p><p>Add the hourly costs together and divide by 60 for the cost per minute. The timer counts only unpaused time. The weekly projection uses planned minutes, even if you run over.</p><p>Reset clears the clock and unlocks your inputs. Closing or reloading the page clears the session.</p><form method=dialog><button>Got it</button></form></dialog>
+<script>
+const $=id=>document.getElementById(id),money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'});
+let running=false,elapsed=0,since=0,rate=0;
+function addGroup(n=1,p=0){
+let g=document.createElement('div');g.className='group';
+g.innerHTML='<label>People<input type=number min=1 max=100000 required></label><label><span></span><input type=number min=0 step=any max=1000000000 required></label><button class=link aria-label="Remove pay group">Remove</button>';
+let [a,b]=g.querySelectorAll('input');a.value=n;b.value=p;
+g.querySelector('button').onclick=()=>{g.remove();calc()};$('groups').append(g);calc()
+}
+function calc(){
+let annual=!$('basis').selectedIndex;
+$('hoursLabel').hidden=!annual;$('hours').disabled=!annual;
+let count=0,sum=0;
+for(let g of $('groups').children){
+g.querySelector('span').textContent=annual?'Avg. salary ($)':'Avg. hourly ($)';
+g.querySelector('button').hidden=$('groups').children.length===1;
+let [a,b]=g.querySelectorAll('input');count+=+a.value;sum+=a.value*b.value
+}
+let ok=!$('setup').querySelector('input:invalid');
+rate=ok?sum/(annual?+$('hours').value:1)/60:0;
+$('start').disabled=$('copy').disabled=!ok;
+$('people').textContent=ok?count:'…';
+$('lengthText').textContent=ok?$('mins').value+' min estimate':'Planned cost';
+for(let [k,v] of Object.entries({rate,total:rate*$('mins').value,year:rate*$('mins').value*52}))$(k).textContent=ok?money(v):'…';
+tick()
+}
+function tick(){
+let ms=elapsed+(running?Date.now()-since:0),s=Math.floor(ms/1000);
+$('time').textContent=[Math.floor(s/3600),Math.floor(s/60)%60,s%60].map(x=>String(x).padStart(2,'0')).join(':');
+$('cost').textContent=money(rate*ms/60000);
+$('state').textContent='● '+(running?(ms>=60000*$('mins').value?'OVERTIME':'LIVE'):$('setup').disabled?'PAUSED':'READY');
+}
+$('setup').oninput=calc;
+$('basis').onchange=()=>{for(let i of document.querySelectorAll('.group label:nth-child(2) input'))i.value=(i.value*($('basis').selectedIndex?1/($('hours').valueAsNumber||2080):($('hours').valueAsNumber||2080))).toFixed(2);calc()};
+$('add').onclick=()=>addGroup();
+$('start').onclick=()=>{
+if(running)elapsed+=Date.now()-since;else since=Date.now();
+running=!running;$('setup').disabled=true;$('start').textContent=running?'Ⅱ  Pause':'▶  Resume';tick()
+};
+$('reset').onclick=()=>{running=false;elapsed=0;$('setup').disabled=false;$('start').textContent='▶  Start meeting';calc()};
+$('copy').onclick=async()=>{let msg='Meeting Math | '+$('people').textContent+' attendees | '+$('time').textContent+' elapsed | Estimated pay cost '+$('cost').textContent+' | '+$('lengthText').textContent+' '+$('total').textContent+' | Weekly for 52 weeks '+$('year').textContent;
+try{await navigator.clipboard.writeText(msg);$('copy').textContent='Copied!';setTimeout(()=>$('copy').textContent='Copy summary',1800)}catch{prompt('Copy meeting summary',msg)}};
+addGroup(6,104000);setInterval(()=>{if(running)tick()},100)
+</script></html>

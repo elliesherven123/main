@@ -44,6 +44,16 @@ AI-powered Disney vacation planning dashboard that centralizes itineraries, dini
 
 ---
 
+### [Meeting Math](https://elliesherven123.github.io/main/meeting-math.html)
+
+[![Meeting Math showing a six-person meeting costing $5 per minute and $7,800 a year if held weekly](Meeting_Math.jpg)](https://elliesherven123.github.io/main/meeting-math.html)
+
+Could this have been an email? Enter the headcount and pay rates, then start the clock to watch the estimated cost climb. See what that weekly check-in adds up to over a year.
+
+`productivity` `calculator` `JavaScript` `GitHub Pages`
+
+---
+
 ### Coming soon...
 More projects on the way — stay tuned!
 
