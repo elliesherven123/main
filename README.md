@@ -36,6 +36,14 @@ AI-powered Disney vacation planning dashboard that centralizes itineraries, dini
 
 ---
 
+### [Marketing BS Translator](marketing-bs-translator.html)
+
+“Let’s circle back” finally gets the translation it deserves. Paste a jargon-filled email for a plain-English rewrite, a Bullshit-O-Meter score, and a completely made-up salary estimate. Copy the rewrite. Keep the roast for the group chat.
+
+`marketing` `satire` `JavaScript` `GitHub Pages`
+
+---
+
 ### Coming soon...
 More projects on the way — stay tuned!
 
