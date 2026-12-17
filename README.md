@@ -2,11 +2,11 @@
 
 ## Projects
 
-### [Campaign Architect](https://elliesherven123.github.io/main/campaign-architect.html)
+### [Campaign Architect](https://elliesherven123.github.io/campaign-architect/)
 
 Work backward from a revenue goal to a channel budget, launch calendar and sales targets. Print the plan for your team.
 
-<a href="https://elliesherven123.github.io/main/campaign-architect.html"><img width="480" src="Campaign_Architect.jpg" alt="Campaign Architect preview"></a>
+<a href="https://elliesherven123.github.io/campaign-architect/"><img width="480" src="Campaign_Architect.jpg" alt="Campaign Architect preview"></a>
 
 ### [Meeting Math](https://elliesherven123.github.io/main/meeting-math.html)
 
